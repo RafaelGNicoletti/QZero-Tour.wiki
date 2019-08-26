@@ -11,3 +11,35 @@ Um código de sala é sorteado de forma aleatória*, o jogador deverá encaixar 
 - É mostrado o código "S306-1". O jogador deverá responde encaixando as peças "Bloco A", "Torre 1", "3º Andar", "Sala 06";
 
 *É melhor ser de forma aleatória? Ou sortear a partir de uma lista específica de salas?
+
+## Anotações
+
+Códigos de salas observados:
+
+- Bloco A:
+    - Térreo:
+        - S002-0
+        - S005-0
+        - S007
+        - S003
+    - 1º Andar:
+        - A101-0
+        - A102-0
+    - 2º Andar:
+        - S209-0
+        - S210-0
+        - E201-0
+        - E202-0
+        - E203-0
+    - 3º Andar, Bloco 1:
+        - S306-1
+    - 5º Andar, Bloco 1:
+        - S507-1
+- Bloco B:
+    - 1º Andar:
+        - S102
+        - L102
+    - 7º Andar:
+        - L703
+        - L703A
+        - L706
