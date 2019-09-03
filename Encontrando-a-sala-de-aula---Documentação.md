@@ -42,6 +42,6 @@ Códigos de salas observados:
         - L703A
         - L706
 
-### Protótipo da tela do jogo:
+## Protótipo da tela do jogo:
 Protótipo da tela do jogo sem as interfaces padrões (como por exemplo, botão de sair do jogo):
 ![](https://lh6.googleusercontent.com/9oi1OpjG-ZwqKKAVHwsCJY7cKSmWlt13LfIro-OwbDFwt-4czqkJQwrKi_eRzI28TI72LdeS66aPGeeoOxJa=w1440-h797-rw)
