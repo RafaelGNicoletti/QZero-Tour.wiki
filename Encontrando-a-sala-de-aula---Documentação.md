@@ -45,3 +45,9 @@ Códigos de salas observados:
 ## Protótipo da tela do jogo:
 Protótipo da tela do jogo sem as interfaces padrões (como por exemplo, botão de sair do jogo):
 ![](https://lh6.googleusercontent.com/9oi1OpjG-ZwqKKAVHwsCJY7cKSmWlt13LfIro-OwbDFwt-4czqkJQwrKi_eRzI28TI72LdeS66aPGeeoOxJa=w1440-h797-rw)
+
+Caso queira utilizar peças ao invés de abas, a ordem de encaixe delas poderia ser assim:
+
+![](https://lh3.googleusercontent.com/s7bxY2sDVemmMRCsfxyNfFqZCAE2abC-J_va8Pfm_MdnPSSQotcOVF3O0JBzlJVDR1eKo_NyvvOGWXn42BgR=w1440-h797-rw)
+
+Aí o problema seria como mostrar essas peças para o jogador.
