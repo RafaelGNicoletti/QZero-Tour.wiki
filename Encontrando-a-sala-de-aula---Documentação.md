@@ -53,4 +53,4 @@ Para facilitar a montagem da lista de salas, ao invés de ser lida pelo inspetor
 
 Para montá-la de um jeito rápido, atualize o arquivo "ListaDeClasses.csv" que está na pasta Assets, após isso coloque o arquivo em um conversor de csv para json (Google). A lista será um vetor de ClassRoom, para colocar no formato certo, escreva "{"classRooms": arquivo-JSON-convertido}".
 
-Anexe o arquivo JSON criado através do inspetor no script "Class Room Getter" do GameObject "ClassroomShowBox".
+Anexe o arquivo JSON criado através do inspetor no script "ClassRoomGetter" do GameObject "ClassroomShowBox".
