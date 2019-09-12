@@ -47,8 +47,6 @@ Protótipo da tela do jogo sem as interfaces padrões (como por exemplo, botão 
 
 ![IndicandoSala](https://user-images.githubusercontent.com/22963660/64178446-de52c400-ce37-11e9-9339-6d46de31cfac.png)
 
-Caso queira utilizar peças ao invés de abas, a ordem de encaixe delas poderia ser assim:
+## Montando a lista de salas:
 
-![Peças](https://user-images.githubusercontent.com/22963660/64178527-017d7380-ce38-11e9-9db5-3c001fb8d305.png)
-
-Aí o problema seria como mostrar essas peças para o jogador.
+Para facilitar a montagem da lista de salas, ao invés de ser lida pelo inspetor dado no próprio Unity, o jogo lê um arquivo JSON que contém o tipo classRooms. Para montá-la de um jeito rápido, atualize o arquivo "ListaDeClasses.csv" que está na pasta Assets, após isso coloque o arquivo em um conversor de csv para json (Google). A lista será um vetor de ClassRoom, para colocar no formato certo, escreva "{"classRooms": arquivo-JSON-convertido}".
