@@ -49,4 +49,8 @@ Protótipo da tela do jogo sem as interfaces padrões (como por exemplo, botão 
 
 ## Montando a lista de salas:
 
-Para facilitar a montagem da lista de salas, ao invés de ser lida pelo inspetor dado no próprio Unity, o jogo lê um arquivo JSON que contém o tipo classRooms. Para montá-la de um jeito rápido, atualize o arquivo "ListaDeClasses.csv" que está na pasta Assets, após isso coloque o arquivo em um conversor de csv para json (Google). A lista será um vetor de ClassRoom, para colocar no formato certo, escreva "{"classRooms": arquivo-JSON-convertido}".
+Para facilitar a montagem da lista de salas, ao invés de ser lida pelo inspetor dado no próprio Unity, o jogo lê um arquivo JSON que contém o tipo classRooms.
+
+Para montá-la de um jeito rápido, atualize o arquivo "ListaDeClasses.csv" que está na pasta Assets, após isso coloque o arquivo em um conversor de csv para json (Google). A lista será um vetor de ClassRoom, para colocar no formato certo, escreva "{"classRooms": arquivo-JSON-convertido}".
+
+Anexe o arquivo JSON criado através do inspetor no script "Class Room Getter" do GameObject "ClassroomShowBox".
